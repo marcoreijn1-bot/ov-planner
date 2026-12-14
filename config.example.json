@@ -1,0 +1,13 @@
+{
+  "timezone": "Europe/Amsterdam",
+  "locations": {
+    "home": [52.0, 5.0],
+    "station": [52.01, 5.01],
+    "destination": [52.02, 5.02]
+  },
+  "calendar_sources": {
+    "university": "https://calendar.example.invalid/feeds/university.ics",
+    "free": "https://calendar.example.invalid/feeds/free-days.ics",
+    "stage": "https://calendar.example.invalid/feeds/internship.ics"
+  }
+}

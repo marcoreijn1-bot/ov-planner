@@ -1,0 +1,35 @@
+# Private runtime config and operator handoff (not for public source)
+config.json
+/PROGRESS.md
+/PUBLIC_FILES.txt
+/scripts/set_ns_api_key.py
+.env
+.env.*
+!.env.example
+*.env
+# Personal calendar caches, planner history and credentials
+data/
+*.ics
+*.ical
+*calendar*.json
+mobile-token
+settings.json
+*.sqlite
+*.sqlite3
+*.db
+# Python/build/test artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.apk
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
