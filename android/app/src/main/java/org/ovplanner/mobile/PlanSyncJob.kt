@@ -1,7 +1,7 @@
 package org.ovplanner.mobile
 
-import android.app.JobParameters
-import android.app.JobService
+import android.app.job.JobParameters
+import android.app.job.JobService
 import android.app.job.JobInfo
 import android.app.job.JobScheduler
 import android.content.ComponentName
