@@ -144,3 +144,4 @@ Gebruiker vroeg de implementatie te stoppen, alle bestanden te behouden, deze st
 - [x] GitHub Actions run `49233979362`, commit `c23e24eb1e7d7cd95e2a0c25df48598c2aeea2e1`: success. Python-tests stap geslaagd; Android JVM-tests/debug APK gebouwd; APK-bestaan geverifieerd en artifact geüpload.
 - [x] Debug APK artifact lokaal gedownload en aanwezig: `ov-planner-debug-apk/app-debug.apk` (829575 bytes). Artifact wordt niet als release aangeboden.
 - [ ] Productieautomatisering blijft uit; geen service/timer/wekker op productie geactiveerd.
+- [x] Laatste voortgangsupdate veilig teruggesynchroniseerd naar openbare repo in commit `7ad345c`; herhaalde CI run `49234339608` voor die commit voltooid met `success`.
