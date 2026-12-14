@@ -145,3 +145,4 @@ Gebruiker vroeg de implementatie te stoppen, alle bestanden te behouden, deze st
 - [x] Debug APK artifact lokaal gedownload en aanwezig: `ov-planner-debug-apk/app-debug.apk` (829575 bytes). Artifact wordt niet als release aangeboden.
 - [ ] Productieautomatisering blijft uit; geen service/timer/wekker op productie geactiveerd.
 - [x] Laatste voortgangsupdate veilig teruggesynchroniseerd naar openbare repo in commit `7ad345c`; herhaalde CI run `49234339608` voor die commit voltooid met `success`.
+- [x] Laatste sync voor commit `1745d7e` (`PROGRESS.md` update) heeft ook groene Actions-run `49234569504` op `main`; debug APK-artifact opnieuw geüpload.
